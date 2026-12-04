@@ -25,13 +25,13 @@ function cargarRecursos(recursos, version) {
 
 function forzarActualizacionCache() {
     var recursos = [
-        'estilos/normalize.css?v40',
-        'estilos/styles.css?v40',
-        'estilos/mediaQueries.css?v40',
-        'javascript/script.js?v40',
+        'estilos/normalize.css?v46',
+        'estilos/styles.css?v46',
+        'estilos/mediaQueries.css?v46',
+        'javascript/script.js?v46',
         // Add other URLs of your resources here
     ];
-    var version = 'v40'; // Use a static or manually managed version
+    var version = 'v46'; // Use a static or manually managed version
     cargarRecursos(recursos, version);
 }
 
